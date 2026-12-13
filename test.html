@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Závěrečný test | MATIKA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/test.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html">Domů</a>
+        <a href="linearni.html">Lineární rovnice</a>
+        <a href="kvadraticke.html">Kvadratické rovnice</a>
+        <a href="priklady.html">Příklady</a>
+        <a href="test.html" class="active">Test</a>
+    </nav>
+
+    <a href="projekt.html" class="nav-button">O projektu ↗</a>
+</header>
+
+<main>
+
+    <section class="lesson-hero">
+        <div class="eyebrow">ZÁVĚREČNÝ TEST / 10 OTÁZEK</div>
+        <h1>Ukaž, co <span>umíš!</span></h1>
+        <p>
+            Ověř si své znalosti lineárních a kvadratických
+            rovnicích na deseti otázkách
+        </p>
+        <div class="lesson-equation">TEST</div>
+    </section>
+
+    <section class="quiz-section">
+
+        <div id="quiz-start" class="quiz-start">
+            <div class="eyebrow">PŘED ZAČÁTKEM</div>
+            <h2>Jsi připraven?</h2>
+            <p>
+                Test obsahuje 10 otázek. Každá správná odpověď
+                je za jeden bod. Na konci uvidíš své hodnocení.
+            </p>
+
+            <div class="quiz-info">
+                <div>
+                    <strong>10</strong>
+                    <span>otázek</span>
+                </div>
+                <div>
+                    <strong>2</strong>
+                    <span>témata</span>
+                </div>
+                <div>
+                    <strong>10</strong>
+                    <span>max. bodů</span>
+                </div>
+            </div>
+
+            <button id="start-quiz" class="btn-primary">
+                Spustit test →
+            </button>
+        </div>
+
+        <div id="quiz-container" hidden>
+
+            <div class="quiz-progress-top">
+                <span id="question-number">OTÁZKA 1 / 10</span>
+                <span id="quiz-points">0 BODŮ</span>
+            </div>
+
+            <div class="quiz-progress-bar">
+                <div id="quiz-progress-fill"></div>
+            </div>
+
+            <div class="quiz-card">
+
+                <div class="eyebrow" id="question-category">
+                    LINEÁRNÍ ROVNICE
+                </div>
+
+                <h2 id="question-text">
+                    Kolik je x?
+                </h2>
+
+                <div id="question-equation" class="quiz-equation">
+                    2x + 4 = 10
+                </div>
+
+                <div id="answer-options" class="answer-options">
+                </div>
+
+                <div id="question-feedback" class="quiz-feedback" hidden></div>
+
+                <button id="next-question" class="btn-primary" disabled>
+                    Další otázka →
+                </button>
+
+            </div>
+
+        </div>
+
+        <div id="quiz-result" class="quiz-result" hidden>
+
+            <div class="eyebrow">VYHODNOCENÍ TESTU</div>
+
+            <h2 id="result-heading">Výborná práce!</h2>
+
+            <div class="result-score">
+                <strong id="final-score">0/10</strong>
+                <span id="final-percentage">0 % úspěšnost</span>
+            </div>
+
+            <div class="result-bar">
+                <div id="result-bar-fill"></div>
+            </div>
+
+            <div class="result-grade">
+                <span>TVÉ HODNOCENÍ</span>
+                <strong id="final-grade">—</strong>
+            </div>
+
+            <p id="result-message"></p>
+
+            <h3>Přehled odpovědí</h3>
+            <div id="answer-review"></div>
+
+            <button id="restart-quiz" class="btn-primary">
+                Zopakovat test
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-finish">
+        <div>
+            <div class="eyebrow">DALŠÍ INFORMACE</div>
+            <h2>Proč projekt vznikl</h2>
+
+        </div>
+
+        <a href="projekt.html" class="btn-primary">
+            O projektu →
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+    <p>Matematika jednoduše.</p>
+</footer>
+
+</body>
+</html>
