@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Příklady | MATIKA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/priklady.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html">Domů</a>
+        <a href="linearni.html">Lineární rovnice</a>
+        <a href="kvadraticke.html">Kvadratické rovnice</a>
+        <a href="priklady.html" class="active">Příklady</a>
+        <a href="test.html">Test</a>
+    </nav>
+
+    <a href="projekt.html" class="nav-button">O projektu ↗</a>
+</header>
+
+<main>
+
+    <section class="lesson-hero">
+        <div class="eyebrow">PŘÍKLADY / PROCVIČOVÁNÍ</div>
+        <h1>Teď počítáš <span>ty.</span></h1>
+        <p>
+            Teorii už znáš, čas ji použít v praxi
+        </p>
+        <div class="lesson-equation">to zvládneš!!</div>
+    </section>
+
+    <section class="practice-page">
+
+        <div class="practice-intro">
+            <div class="eyebrow">SAMOSTATNÉ PROCVIČOVÁNÍ</div>
+            <h2>Vyber si téma.</h2>
+            <p>
+                Můžeš procvičovat lineární i kvadratické rovnice.
+                Příklady se generují náhodně.
+            </p>
+        </div>
+
+        <div class="exercise-layout">
+
+            <div class="exercise-main">
+
+                <div class="exercise-toolbar">
+                    <label for="exercise-type">Typ rovnice</label>
+
+                    <select id="exercise-type">
+                        <option value="linear">Lineární rovnice</option>
+                        <option value="quadratic">Kvadratické rovnice</option>
+                    </select>
+                </div>
+
+                <div class="exercise-card">
+
+                    <div class="exercise-top">
+                        <span>AKTUÁLNÍ PŘÍKLAD</span>
+                        <span id="exercise-number">PŘÍKLAD 1</span>
+                    </div>
+
+                    <div id="exercise-equation" class="exercise-equation">
+                        3x + 5 = 20
+                    </div>
+
+                    <div id="exercise-instruction">
+                        Vypočítej hodnotu neznámé x.
+                    </div>
+
+                    <form id="exercise-form">
+
+                        <div id="linear-answer">
+                            <label for="exercise-answer">Výsledek x =</label>
+                            <input type="number" id="exercise-answer"
+                                   step="any" placeholder="Zadej výsledek"
+                                   required>
+                        </div>
+
+                        <div id="quadratic-answer" hidden>
+                            <label>Zadej oba kořeny:</label>
+                            <div class="quadratic-inputs">
+                                <input type="number" id="root-one"
+                                       step="any" placeholder="x₁">
+                                <input type="number" id="root-two"
+                                       step="any" placeholder="x₂">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-primary">
+                            Zkontrolovat výsledek →
+                        </button>
+
+                    </form>
+
+                    <div id="exercise-feedback" class="feedback-box" hidden></div>
+
+                    <div class="exercise-actions">
+                        <button id="solution-button" class="hint-button">
+                            Zobrazit postup řešení
+                        </button>
+
+                        <button id="next-exercise" class="btn-secondary">
+                            Další příklad ↻
+                        </button>
+                    </div>
+
+                    <div id="exercise-solution" class="feedback-box" hidden></div>
+
+                </div>
+
+            </div>
+
+            <aside class="exercise-sidebar">
+
+                <div class="score-card">
+                    <div class="eyebrow">TVOJE STATISTIKY</div>
+
+                    <div class="score-number" id="score">0</div>
+                    <p>Správně vyřešených příkladů</p>
+
+                    <div class="score-divider"></div>
+
+                    <div class="score-row">
+                        <span>Vyřešeno celkem</span>
+                        <strong id="total">0</strong>
+                    </div>
+
+                    <div class="score-row">
+                        <span>Úspěšnost</span>
+                        <strong id="percentage">0 %</strong>
+                    </div>
+
+                </div>
+
+                <div class="exercise-tip">
+                    <div class="eyebrow">TIP PRO STUDIUM</div>
+                    <h3>Nepospíchej!</h3>
+                    <p>
+                        Nejdůležitější je správné pochopení principu a dojití k výsledku. Na čase vůbec nezáleží.
+                        Pokud zrovna nepíšeš písemku.
+                    </p>
+                </div>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+    <section class="lesson-finish">
+        <div>
+            <div class="eyebrow">ZÁVĚREČNÁ VÝZVA</div>
+            <h2>Otestuj své znalosti.</h2>
+            <p>
+                Zkus závěrečný test a zjisti, jak dobře
+                zvládáš naučené rovnice.
+            </p>
+        </div>
+
+        <a href="test.html" class="btn-primary">
+            Přejít na test →
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+    <p>Matematika jednoduše.</p>
+
+</footer>
+
+</body>
+</html>

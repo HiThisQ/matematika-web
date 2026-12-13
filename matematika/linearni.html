@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lineární rovnice | MATIKA</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/linearni.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+
+    <nav class="nav-links">
+        <a href="index.html">Domů</a>
+        <a href="linearni.html" class="active">Lineární rovnice</a>
+        <a href="kvadraticke.html">Kvadratické rovnice</a>
+        <a href="priklady.html">Příklady</a>
+        <a href="test.html">Test</a>
+    </nav>
+
+    <a href="projekt.html" class="nav-button">O projektu ↗</a>
+</header>
+
+<main>
+
+    <!-- HLAVNÍ NADPIS -->
+    <section class="lesson-hero">
+        <div class="eyebrow">LEKCE 01 / ZÁKLADY ROVNIC</div>
+        <h1>Lineární <span>rovnice.</span></h1>
+        <p>
+            Neznámá, několik matematických operací
+            a jen jedno správné řešení.
+        </p>
+
+        <div class="lesson-equation">ax + b = 0</div>
+    </section>
+    <section class="linear-video-section">
+        <div class="video-content">
+
+            <div class="video-text">
+
+
+                <h1>Co jsou lineární rovnice?</h1>
+
+                <p>
+                    Podívej se na krátké video, které ti představí
+                    základní principy lineárních rovnic a ukáže,
+                    jak s nimi pracovat.
+                </p>
+            </div>
+
+            <div class="project-video">
+                <video controls>
+                    <source src="assets/video/video.mp4" type="video/mp4">
+                    Tvůj prohlížeč nepodporuje přehrávání videa.
+                </video>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TEORETICKÁ ČÁST -->
+    <section class="lesson-section">
+
+        <div class="lesson-heading">
+            <div class="eyebrow">01 / TEORIE</div>
+            <h2>Co vůbec lineární rovnice je?</h2>
+        </div>
+
+        <div class="theory-layout">
+
+            <div class="theory-text">
+                <p>
+                    V lineární rovnici najdeme pouze jednu neznámou
+                    s první mocninou a jedním řešením.
+                </p>
+
+                <p>
+                    Naším cílem je zjistit hodnotu neznámé
+                    <strong>x</strong>, pro kterou bude levá
+                    a pravá strana rovnice správně vycházet.
+                </p>
+
+                <div class="formula-box">
+                    <span>ZÁKLADNÍ TVAR</span>
+                    <strong>ax + b = 0</strong>
+                    <small>a, b jsou reálná čísla, a ≠ 0</small>
+                </div>
+            </div>
+
+            <div class="theory-visual">
+                <div class="balance-icon">⚖</div>
+                <h3>Rovnováha obou stran</h3>
+                <p>
+                    Při provedení základní matematické operace neboli úpravy provadíme ji na každé straně pro každý člen.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- VZOROVÝ PŘÍKLAD -->
+    <section class="example-section">
+
+        <div class="lesson-heading">
+            <div class="eyebrow">02 / UKÁZKA ŘEŠENÍ</div>
+            <h2>Pojďme vyřešit náš první příklad.</h2>
+            <p>
+                Procházej jednotlivé kroky a sleduj,
+                jak se dostaneme k výsledku.
+            </p>
+        </div>
+
+        <div class="solver-card">
+
+            <div class="solver-top">
+                <span>VZOROVÝ PŘÍKLAD</span>
+                <span id="step-counter">KROK 0 / 3</span>
+            </div>
+
+            <div class="solver-equation" id="solver-equation">
+                2x + 4 = 10
+            </div>
+
+            <div class="solver-divider"></div>
+
+            <div class="solver-explanation" id="solver-explanation">
+                Začneme jednoduchou lineární rovnicí.
+                Klikni na tlačítko a pojďme ji vyřešit.
+            </div>
+
+            <div class="solver-progress">
+                <div id="solver-progress-fill"></div>
+            </div>
+
+            <button class="btn-primary solver-button" id="next-step">
+                Zobrazit první krok →
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- PROCVIČOVÁNÍ -->
+    <section class="practice-section">
+
+        <div class="lesson-heading">
+            <div class="eyebrow">03 / VYZKOUŠEJ SI TO</div>
+            <h2>Teď jsi na řadě ty.</h2>
+            <p>
+                Vyřeš následující rovnici a zadej hodnotu
+                neznámé x.
+            </p>
+        </div>
+
+        <div class="practice-card">
+
+            <div class="practice-label">SAMOSTATNÉ PROCVIČOVÁNÍ</div>
+
+            <div class="practice-equation">
+                3x + 5 = 20
+            </div>
+
+            <form id="practice-form">
+                <label for="answer">Jaká je hodnota x?</label>
+
+                <div class="answer-row">
+                    <span>x =</span>
+                    <input
+                        type="number"
+                        id="answer"
+                        step="any"
+                        placeholder="?"
+                        required
+                    >
+                    <button type="submit" class="btn-primary">
+                        Ověřit
+                    </button>
+                </div>
+            </form>
+
+            <button class="hint-button" id="show-hint">
+                Potřebuji nápovědu
+            </button>
+
+            <div id="hint" class="feedback-box" hidden>
+                Nejprve odečti 5 od obou stran rovnice.
+                Potom vyděl obě strany číslem 3.
+            </div>
+
+            <div id="practice-feedback" class="feedback-box" hidden></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ZÁVĚR LEKCE -->
+    <section class="lesson-finish">
+        <div>
+            <div class="eyebrow">DALŠÍ KROK</div>
+            <h2>Chceš pokračovat?</h2>
+            <p>
+                Až zvládneš lineární rovnice, můžeš se
+                pustit do rovnic kvadratických.
+            </p>
+        </div>
+
+        <a href="kvadraticke.html" class="btn-primary">
+            Kvadratické rovnice →
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="index.html" class="logo">MATI<span>KA.</span></a>
+    <p>Matematika jednoduše.</p>
+</footer>
+
+</body>
+</html>
